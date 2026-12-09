@@ -1,0 +1,7 @@
+
+gradio
+diffusers
+transformers
+accelerate
+safetensors
+spaces
